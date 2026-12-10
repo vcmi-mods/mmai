@@ -10,6 +10,8 @@
   "models": {},
   "useCreatureSpells": true,
   "fallback": "BattleAI",
+  "fallbackValueThreshold": -1.4,
+  "shootActionWeight": 1000,
   "temperature": 0,
   "seed": 0
 }

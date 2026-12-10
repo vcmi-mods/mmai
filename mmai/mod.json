@@ -26,6 +26,9 @@
         "3.1.1": [
             "Added creature spellcasting delegated to BattleAI",
             "Removed misleading error log during MMAI load"
+        ],
+        "3.2.0": [
+            "Added new settings: fallbackValueThreshold, shootActionWeight"
         ]
     },
     "compatibility": {
